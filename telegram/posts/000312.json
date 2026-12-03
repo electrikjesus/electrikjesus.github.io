@@ -18,7 +18,12 @@
   "text_html": "We will have blurred background and variable transparency for foreground and background windows in Android 17 thanks to our new Retro-Style theme engine",
   "link_preview": null,
   "poll": null,
-  "reactions": [],
+  "reactions": [
+    {
+      "emoji": "❤",
+      "count": "1"
+    }
+  ],
   "unsupported": false,
   "comments": [],
   "comments_count": 0

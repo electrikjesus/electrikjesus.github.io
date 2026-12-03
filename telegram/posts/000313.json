@@ -1,0 +1,30 @@
+{
+  "id": 313,
+  "date": "2026-12-03T09:49:09+00:00",
+  "service": false,
+  "forwarded_from": null,
+  "reply_to": null,
+  "media": [
+    {
+      "type": "video",
+      "msg_id": 313,
+      "duration": "1:12",
+      "ratio": 1.7778,
+      "round": false,
+      "thumb": "/media/tg/313/313-thumb.jpg",
+      "poster": null
+    }
+  ],
+  "text_html": "Unified display settings for Android Desktop/Tablet setups",
+  "link_preview": null,
+  "poll": null,
+  "reactions": [
+    {
+      "emoji": "❤",
+      "count": "1"
+    }
+  ],
+  "unsupported": false,
+  "comments": [],
+  "comments_count": 0
+}
